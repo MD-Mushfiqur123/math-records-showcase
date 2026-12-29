@@ -146,10 +146,11 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
 
 /* Figure & Legend */
 .rs-fig{background:var(--soft);border-radius:32px;padding:clamp(18px,3.4vw,40px);margin:0}
-.rs-legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin-bottom:20px;font-size:.88rem;color:#3a3a3c}
-.rs-legend li{display:inline-flex;align-items:center;gap:8px}
+.rs-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:22px;font-size:.85rem;color:#3a3a3c}
+.rs-legend li{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 .sw{display:inline-block;flex:none}
 .sw.dot{width:12px;height:12px;border-radius:50%;background:var(--c)}
+.sw.hollow{width:12px;height:12px;border-radius:50%;background:#fff;border:2.5px solid var(--c)}
 .sw.line{width:26px;height:0;border-top:3px solid var(--c)}
 .rs-svg{width:100%;height:auto;display:block}
 .rs-fig figcaption{margin-top:20px;font-size:.95rem;color:#3a3a3c;max-width:78ch;line-height:1.5}
@@ -345,65 +346,65 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
       </div>
       <figure class="rs-fig">
         <ul class="rs-legend">
-          <li><span class="sw dot" style="--c:#6e6e73"></span>Prior published best (= 100)</li>
+          <li><span class="sw hollow" style="--c:#6e6e73"></span>Prior published best (= 100)</li>
           <li><span class="sw line" style="--c:var(--r-ins)"></span>Deletion &amp; DNA codes</li>
           <li><span class="sw line" style="--c:var(--r-ter)"></span>Ternary constant-weight</li>
           <li><span class="sw line" style="--c:var(--r-cov)"></span>La Jolla covering (minimize)</li>
         </ul>
-        <svg class="rs-svg" viewBox="0 0 960 320" role="img" aria-label="Dumbbell chart of confirmed breaks normalized to prior best = 100">
-          <!-- Vertical baseline at x=420 (value=100) -->
-          <line x1="420" y1="20" x2="420" y2="275" stroke="#0a0a0b" stroke-width="1.5" stroke-dasharray="5 5"/>
-          <text x="420" y="298" text-anchor="middle" fill="#6e6e73" font-size="13" font-weight="600">Prior best = 100</text>
-          <text x="220" y="298" text-anchor="middle" fill="#86868b" font-size="12">← Fewer blocks better</text>
-          <text x="640" y="298" text-anchor="middle" fill="#86868b" font-size="12">More codewords better →</text>
+        <svg class="rs-svg" viewBox="0 0 960 328" role="img" aria-label="Dumbbell chart of confirmed breaks normalized to prior best = 100">
+          <!-- Vertical baseline at x=430 (value=100) -->
+          <line x1="430" y1="18" x2="430" y2="274" stroke="#0a0a0b" stroke-width="1.5" stroke-dasharray="5 5"/>
+          <text x="430" y="304" text-anchor="middle" fill="#6e6e73" font-size="13" font-weight="600">Prior best = 100</text>
+          <text x="290" y="304" text-anchor="middle" fill="#86868b" font-size="12">&larr; Fewer blocks better</text>
+          <text x="585" y="304" text-anchor="middle" fill="#86868b" font-size="12">More codewords better &rarr;</text>
 
-          <!-- Row 1: D4(6, t=2) 20 -> 27 (+35.0%) -> 135 -->
-          <line x1="160" y1="45" x2="770" y2="45" stroke="#e5e5ea" stroke-width="1"/>
-          <text x="16" y="49" fill="#0a0a0b" font-size="14" font-weight="600">D4(6, t=2) DNA</text>
-          <line x1="420" y1="45" x2="648" y2="45" stroke="#0a63c9" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="420" cy="45" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="648" cy="45" r="7" fill="#0a63c9"/>
-          <text x="785" y="49" fill="#0a0a0b" font-size="14" font-weight="600">20 → 27 <tspan fill="#0a63c9">(+35.0%)</tspan></text>
+          <!-- Row 1: D4(6, t=2) 20 -> 27 (+35.0%) -->
+          <line x1="195" y1="44" x2="735" y2="44" stroke="#e5e5ea" stroke-width="1"/>
+          <text x="8" y="48" fill="#0a0a0b" font-size="14" font-weight="600">D4(6, t=2) DNA</text>
+          <line x1="430" y1="44" x2="655" y2="44" stroke="#0a63c9" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="430" cy="44" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
+          <circle cx="655" cy="44" r="7" fill="#0a63c9"/>
+          <text x="755" y="48" fill="#0a0a0b" font-size="14" font-weight="600">20 &rarr; 27 <tspan fill="#0a63c9">(+35.0%)</tspan></text>
 
-          <!-- Row 2: D2(12, 3) 360 -> 482 (+33.9%) -> 133.9 -->
-          <line x1="160" y1="88" x2="770" y2="88" stroke="#e5e5ea" stroke-width="1"/>
-          <text x="16" y="92" fill="#0a0a0b" font-size="14" font-weight="600">D2(12, 3) Deletion</text>
-          <line x1="420" y1="88" x2="640" y2="88" stroke="#0a63c9" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="420" cy="88" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="640" cy="88" r="7" fill="#0a63c9"/>
-          <text x="785" y="92" fill="#0a0a0b" font-size="14" font-weight="600">360 → 482 <tspan fill="#0a63c9">(+33.9%)</tspan></text>
+          <!-- Row 2: D2(12, 3) 360 -> 482 (+33.9%) -->
+          <line x1="195" y1="88" x2="735" y2="88" stroke="#e5e5ea" stroke-width="1"/>
+          <text x="8" y="92" fill="#0a0a0b" font-size="14" font-weight="600">D2(12, 3) Deletion</text>
+          <line x1="430" y1="88" x2="648" y2="88" stroke="#0a63c9" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="430" cy="88" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
+          <circle cx="648" cy="88" r="7" fill="#0a63c9"/>
+          <text x="755" y="92" fill="#0a0a0b" font-size="14" font-weight="600">360 &rarr; 482 <tspan fill="#0a63c9">(+33.9%)</tspan></text>
 
-          <!-- Row 3: A3(10, 3, 7) 960 -> 1218 (+26.9%) -> 126.9 -->
-          <line x1="160" y1="131" x2="770" y2="131" stroke="#e5e5ea" stroke-width="1"/>
-          <text x="16" y="135" fill="#0a0a0b" font-size="14" font-weight="600">A3(10, 3, 7)</text>
-          <line x1="420" y1="131" x2="595" y2="131" stroke="#7b2fb5" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="420" cy="131" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="595" cy="131" r="7" fill="#7b2fb5"/>
-          <text x="785" y="135" fill="#0a0a0b" font-size="14" font-weight="600">960 → 1218 <tspan fill="#7b2fb5">(+26.9%)</tspan></text>
+          <!-- Row 3: A3(10, 3, 7) 960 -> 1218 (+26.9%) -->
+          <line x1="195" y1="132" x2="735" y2="132" stroke="#e5e5ea" stroke-width="1"/>
+          <text x="8" y="136" fill="#0a0a0b" font-size="14" font-weight="600">A3(10, 3, 7)</text>
+          <line x1="430" y1="132" x2="604" y2="132" stroke="#7b2fb5" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="430" cy="132" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
+          <circle cx="604" cy="132" r="7" fill="#7b2fb5"/>
+          <text x="755" y="136" fill="#0a0a0b" font-size="14" font-weight="600">960 &rarr; 1218 <tspan fill="#7b2fb5">(+26.9%)</tspan></text>
 
-          <!-- Row 4: C(32, 19, 3) 11 -> 10 (-9.1%) -> 90.9 -->
-          <line x1="160" y1="174" x2="770" y2="174" stroke="#e5e5ea" stroke-width="1"/>
-          <text x="16" y="178" fill="#0a0a0b" font-size="14" font-weight="600">C(32, 19, 3)</text>
-          <line x1="420" y1="174" x2="360" y2="174" stroke="#1b7a3a" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="420" cy="174" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="360" cy="174" r="7" fill="#1b7a3a"/>
-          <text x="785" y="178" fill="#0a0a0b" font-size="14" font-weight="600">11 → 10 <tspan fill="#1b7a3a">(-9.1%)</tspan></text>
+          <!-- Row 4: C(32, 19, 3) 11 -> 10 (-9.1%) -->
+          <line x1="195" y1="176" x2="735" y2="176" stroke="#e5e5ea" stroke-width="1"/>
+          <text x="8" y="180" fill="#0a0a0b" font-size="14" font-weight="600">C(32, 19, 3)</text>
+          <line x1="430" y1="176" x2="365" y2="176" stroke="#1b7a3a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="430" cy="176" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
+          <circle cx="365" cy="176" r="7" fill="#1b7a3a"/>
+          <text x="755" y="180" fill="#0a0a0b" font-size="14" font-weight="600">11 &rarr; 10 <tspan fill="#1b7a3a">(-9.1%)</tspan></text>
 
-          <!-- Row 5: C(82, 19, 2) 25 -> 24 (-4.0%) -> 96.0 -->
-          <line x1="160" y1="217" x2="770" y2="217" stroke="#e5e5ea" stroke-width="1"/>
-          <text x="16" y="221" fill="#0a0a0b" font-size="14" font-weight="600">C(82, 19, 2)</text>
-          <line x1="420" y1="217" x2="394" y2="217" stroke="#1b7a3a" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="420" cy="217" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="394" cy="217" r="7" fill="#1b7a3a"/>
-          <text x="785" y="221" fill="#0a0a0b" font-size="14" font-weight="600">25 → 24 <tspan fill="#1b7a3a">(-4.0%)</tspan></text>
+          <!-- Row 5: C(82, 19, 2) 25 -> 24 (-4.0%) -->
+          <line x1="195" y1="220" x2="735" y2="220" stroke="#e5e5ea" stroke-width="1"/>
+          <text x="8" y="224" fill="#0a0a0b" font-size="14" font-weight="600">C(82, 19, 2)</text>
+          <line x1="430" y1="220" x2="401" y2="220" stroke="#1b7a3a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="430" cy="220" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
+          <circle cx="401" cy="220" r="7" fill="#1b7a3a"/>
+          <text x="755" y="224" fill="#0a0a0b" font-size="14" font-weight="600">25 &rarr; 24 <tspan fill="#1b7a3a">(-4.0%)</tspan></text>
 
-          <!-- Row 6: C(56, 13, 2) 25 -> 24 (-4.0%) -> 96.0 -->
-          <line x1="160" y1="260" x2="770" y2="260" stroke="#e5e5ea" stroke-width="1"/>
-          <text x="16" y="264" fill="#0a0a0b" font-size="14" font-weight="600">C(56, 13, 2)</text>
-          <line x1="420" y1="260" x2="394" y2="260" stroke="#1b7a3a" stroke-width="4" stroke-linecap="round"/>
-          <circle cx="420" cy="260" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="394" cy="260" r="7" fill="#1b7a3a"/>
-          <text x="785" y="264" fill="#0a0a0b" font-size="14" font-weight="600">25 → 24 <tspan fill="#1b7a3a">(-4.0%)</tspan></text>
+          <!-- Row 6: C(56, 13, 2) 25 -> 24 (-4.0%) -->
+          <line x1="195" y1="264" x2="735" y2="264" stroke="#e5e5ea" stroke-width="1"/>
+          <text x="8" y="268" fill="#0a0a0b" font-size="14" font-weight="600">C(56, 13, 2)</text>
+          <line x1="430" y1="264" x2="401" y2="264" stroke="#1b7a3a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="430" cy="264" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
+          <circle cx="401" cy="264" r="7" fill="#1b7a3a"/>
+          <text x="755" y="268" fill="#0a0a0b" font-size="14" font-weight="600">25 &rarr; 24 <tspan fill="#1b7a3a">(-4.0%)</tspan></text>
         </svg>
         <figcaption>Normalized comparison across confirmed baseline breaks. All witness sets are independently verified with zero violations.</figcaption>
       </figure>
