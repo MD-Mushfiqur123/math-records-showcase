@@ -358,13 +358,13 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
           <text x="290" y="304" text-anchor="middle" fill="#86868b" font-size="12">&larr; Fewer blocks better</text>
           <text x="585" y="304" text-anchor="middle" fill="#86868b" font-size="12">More codewords better &rarr;</text>
 
-          <!-- Row 1: D4(6, t=2) 20 -> 27 (+35.0%) -->
+          <!-- Row 1: D4(6, t=2) 20 -> 28 (+40.0%) -->
           <line x1="195" y1="44" x2="735" y2="44" stroke="#e5e5ea" stroke-width="1"/>
           <text x="8" y="48" fill="#0a0a0b" font-size="14" font-weight="600">D4(6, t=2) DNA</text>
-          <line x1="430" y1="44" x2="655" y2="44" stroke="#0a63c9" stroke-width="4" stroke-linecap="round"/>
+          <line x1="430" y1="44" x2="682" y2="44" stroke="#0a63c9" stroke-width="4" stroke-linecap="round"/>
           <circle cx="430" cy="44" r="6" fill="#fff" stroke="#6e6e73" stroke-width="2.5"/>
-          <circle cx="655" cy="44" r="7" fill="#0a63c9"/>
-          <text x="755" y="48" fill="#0a0a0b" font-size="14" font-weight="600">20 &rarr; 27 <tspan fill="#0a63c9">(+35.0%)</tspan></text>
+          <circle cx="682" cy="44" r="7" fill="#0a63c9"/>
+          <text x="755" y="48" fill="#0a0a0b" font-size="14" font-weight="600">20 &rarr; 28 <tspan fill="#0a63c9">(+40.0%)</tspan></text>
 
           <!-- Row 2: D2(12, 3) 360 -> 482 (+33.9%) -->
           <line x1="195" y1="88" x2="735" y2="88" stroke="#e5e5ea" stroke-width="1"/>
@@ -472,9 +472,9 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
 
         <article class="rs-card">
           <p class="rs-tag"><span class="rs-dot" style="background:var(--r-ins)"></span>DNA 2-Deletion Code</p>
-          <h3>D<sub>4</sub>(6, t=2) = 27</h3>
-          <p class="rs-big"><span class="was">20</span><span class="arr">→</span><span class="now ins">27</span><small>+7 DNA codewords (+35.0% vs cited baseline)</small></p>
-          <p>Quaternary {A,C,G,T} 6-mers with zero shared 4-mer subsequences (CP-SAT also reached 28).</p>
+          <h3>D<sub>4</sub>(6, t=2) = 28</h3>
+          <p class="rs-big"><span class="was">20</span><span class="arr">→</span><span class="now ins">28</span><small>+8 DNA codewords (+40.0% vs cited baseline)</small></p>
+          <p>Quaternary {A,C,G,T} 6-mers with zero shared 4-mer subsequences (verified via CP-SAT).</p>
           <ul class="rs-facts">
             <li><strong>HiGHS LP ceiling:</strong> 33 (33.33 exact LP)</li>
             <li><strong>Larger sets:</strong> D4(7)=59, D4(8)=129, D4(9)=335</li>
@@ -534,7 +534,7 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
             <tr data-family="coding" data-tier="confirmed"><th>A3(8, 3, 5)</th><td>Ternary Const-Weight</td><td class="num">—</td><td class="num">174</td><td><span class="badge pass">Confirmed Break</span></td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/a3-8-3-5-174" target="_blank" rel="noopener">a3-8-3-5-174</a></td></tr>
             <tr data-family="coding" data-tier="confirmed"><th>D3(10, 5)</th><td>Ternary Deletion</td><td class="num">—</td><td class="num">195</td><td><span class="badge pass">Confirmed Break</span></td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/d3-10-5-195" target="_blank" rel="noopener">d3-10-5-195</a></td></tr>
             <tr data-family="coding" data-tier="confirmed"><th>D3(5, 3)</th><td>Ternary Deletion</td><td class="num">—</td><td class="num">30</td><td><span class="badge pass">Confirmed Break</span></td><td><a class="tbl-link" href="https://doi.org/10.6084/m9.figshare.35515141" target="_blank" rel="noopener">Figshare DOI</a></td></tr>
-            <tr data-family="coding" data-tier="confirmed"><th>D4(6, t=2)</th><td>DNA 2-Deletion</td><td class="num">20 (LP &le; 33)</td><td class="num">27</td><td><span class="badge pass">Confirmed (+35.0%)</span></td><td><a class="tbl-link" href="https://doi.org/10.6084/m9.figshare.35515090" target="_blank" rel="noopener">Figshare DOI</a></td></tr>
+            <tr data-family="coding" data-tier="confirmed"><th>D4(6, t=2)</th><td>DNA 2-Deletion</td><td class="num">20 (LP &le; 33)</td><td class="num">28</td><td><span class="badge pass">Confirmed (+40.0%)</span></td><td><a class="tbl-link" href="https://doi.org/10.6084/m9.figshare.35515090" target="_blank" rel="noopener">Figshare DOI</a></td></tr>
 
             <tr data-family="coding" data-tier="lb"><th>D4(7, t=2)</th><td>DNA 2-Deletion</td><td class="num">Helberg: 5 (LP &le; 87)</td><td class="num">59</td><td><span class="badge pass">Beats Helberg (11.8x)</span></td><td><a class="tbl-link" href="https://doi.org/10.6084/m9.figshare.35515150" target="_blank" rel="noopener">Figshare DOI</a></td></tr>
             <tr data-family="coding" data-tier="lb"><th>D4(8, t=2)</th><td>DNA 2-Deletion</td><td class="num">Helberg: 6</td><td class="num">129</td><td><span class="badge pass">Beats Helberg (21.5x)</span></td><td><a class="tbl-link" href="https://doi.org/10.6084/m9.figshare.35515150" target="_blank" rel="noopener">Figshare DOI</a></td></tr>
