@@ -361,7 +361,7 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
       <p class="eyebrow rv">RESEARCH AND BREAKTHROUGHS</p>
       <h1 class="rv" style="--d:.05s">Verified bounds, built to check.</h1>
       <p class="lede rv" style="--d:.1s">Every record break and constructive lower bound discovered by <strong>Md Mushfiqur Rahim</strong> across deletion-correcting codes, La Jolla covering designs, weak Sidon sets, and extremal graphs — backed by downloadable witnesses and clean-room verifiers.</p>
-      <p class="rs-note rv" style="--d:.15s">54 confirmed breaks · 31 verified lower bounds · 0 collisions</p>
+      <p class="rs-note rv" style="--d:.15s">54 confirmed breaks · 39 verified lower bounds · 0 collisions</p>
     </div>
   </section>
 
@@ -369,15 +369,15 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
     <div class="wrap">
       <div class="head rv">
         <p class="eyebrow">THE LEDGER</p>
-        <h2>85 verified mathematical results across 3 problem families.</h2>
+        <h2>93 verified mathematical results across 3 problem families.</h2>
       </div>
       <div class="rs-hero-num rv" style="--d:.08s">
-        <span class="big">85</span>
+        <span class="big">93</span>
         <p>verified discoveries with exact witness files &amp; zero collisions</p>
       </div>
       <ul class="rs-fam rv" style="--d:.12s">
         <li>
-          <span class="n">62</span>
+          <span class="n">65</span>
           <span class="t"><span class="rs-dot" style="background:var(--r-ins-d)"></span>Deletion &amp; Coding</span>
           <span class="s">Binary, ternary &amp; DNA 4-ary codes including 44 Houghten 2008 ins/del &amp; edit breaks.</span>
         </li>
@@ -387,9 +387,9 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
           <span class="s">La Jolla C(82,19,2)=24, C(32,19,3)=10, and C(56,13,2)=24 verified block sets.</span>
         </li>
         <li>
-          <span class="n">20</span>
+          <span class="n">25</span>
           <span class="t"><span class="rs-dot" style="background:var(--r-ter-d)"></span>Extremal &amp; Sidon</span>
-          <span class="s">OEIS A288583(10)=76, A288583(11)&ge;92, C6-free Turan n=38..45, and Girth-5 n=51..60.</span>
+          <span class="s">OEIS A288583(10)=76, A288583(11)&ge;92, C6-free Turan n=38..50, and Girth-5 n=51..60.</span>
         </li>
         <li>
           <span class="n">54</span>
@@ -397,7 +397,7 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
           <span class="s">Explicitly beat published baselines in OEIS, La Jolla, Houghten 2008 &amp; Zenodo.</span>
         </li>
       </ul>
-      <p class="muted rs-small rv" style="--d:.16s">Honest scope: 54 entries beat explicit published baselines; 31 entries are newly verified constructive lower bounds / exact UNSAT bounds (with HiGHS LP upper bounds computed for D4(6,2)&lt;=33, D4(7,2)&lt;=87, D3(8,2)&lt;=57) where no centralized table or optimality proof exists yet.</p>
+      <p class="muted rs-small rv" style="--d:.16s">Honest scope: 54 entries beat explicit published baselines; 39 entries are newly verified constructive lower bounds / exact UNSAT bounds (with HiGHS LP upper bounds computed for D4(6,2)&lt;=33, D4(7,2)&lt;=87, D3(8,2)&lt;=57) where no centralized table or optimality proof exists yet.</p>
     </div>
   </section>
 
@@ -752,14 +752,14 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
     <div class="wrap">
       <div class="head rv">
         <p class="eyebrow">COMPLETE TABLE</p>
-        <h2>All 85 verified discoveries.</h2>
+        <h2>All 93 verified discoveries.</h2>
         <p class="lede">Filter by problem family. Every row maps to a saved witness file and verifier.</p>
       </div>
       <div class="rs-filters rv" role="group" aria-label="Filter results">
-        <button class="rs-f" type="button" data-filter="all" aria-pressed="true">All <span>85</span></button>
-        <button class="rs-f" type="button" data-filter="coding" aria-pressed="false">Deletion &amp; coding <span>62</span></button>
+        <button class="rs-f" type="button" data-filter="all" aria-pressed="true">All <span>93</span></button>
+        <button class="rs-f" type="button" data-filter="coding" aria-pressed="false">Deletion &amp; coding <span>65</span></button>
         <button class="rs-f" type="button" data-filter="covering" aria-pressed="false">Covering designs <span>3</span></button>
-        <button class="rs-f" type="button" data-filter="extremal" aria-pressed="false">Extremal &amp; Sidon <span>20</span></button>
+        <button class="rs-f" type="button" data-filter="extremal" aria-pressed="false">Extremal &amp; Sidon <span>25</span></button>
       </div>
       <div class="rs-tablewrap rv" style="--d:.08s">
         <table class="rs-table">
@@ -860,6 +860,14 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
             <tr data-family="extremal"><th>ex(58, {C3,C4})</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>Girth &ge; 5</td><td class="num">Open</td><td class="num"><strong>&ge; 200</strong></td><td class="num">Verified LB</td><td>OEIS A006856</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">girth5_ext_56_60</a></td></tr>
             <tr data-family="extremal"><th>ex(59, {C3,C4})</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>Girth &ge; 5</td><td class="num">Open</td><td class="num"><strong>&ge; 207</strong></td><td class="num">Verified LB</td><td>OEIS A006856</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">girth5_ext_56_60</a></td></tr>
             <tr data-family="extremal"><th>ex(60, {C3,C4})</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>Girth &ge; 5</td><td class="num">Open</td><td class="num"><strong>&ge; 212</strong></td><td class="num">Verified LB</td><td>OEIS A006856</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">girth5_ext_56_60</a></td></tr>
+            <tr data-family="coding"><th>D3(11, t=2)</th><td><span class="rs-dot" style="background:var(--r-ins)"></span>Ternary 2-Del</td><td class="num">10</td><td class="num"><strong>287</strong></td><td class="num">28.7x</td><td>Helberg</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">dna_del_batch2</a></td></tr>
+            <tr data-family="coding"><th>D3(12, t=3)</th><td><span class="rs-dot" style="background:var(--r-ins)"></span>Ternary 3-Del</td><td class="num">7</td><td class="num"><strong>79</strong></td><td class="num">11.29x</td><td>Helberg</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">dna_del_batch2</a></td></tr>
+            <tr data-family="coding"><th>D4(10, t=4)</th><td><span class="rs-dot" style="background:var(--r-ins)"></span>DNA 4-Deletion</td><td class="num">4</td><td class="num"><strong>24</strong></td><td class="num">6.0x</td><td>Helberg</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">dna_del_batch2</a></td></tr>
+            <tr data-family="extremal"><th>ex(46, C6)</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>C6-Free Turan</td><td class="num">Open</td><td class="num"><strong>&ge; 123</strong></td><td class="num">Verified LB</td><td>OEIS A402872</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">c6_ext_46_50</a></td></tr>
+            <tr data-family="extremal"><th>ex(47, C6)</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>C6-Free Turan</td><td class="num">Open</td><td class="num"><strong>&ge; 126</strong></td><td class="num">Verified LB</td><td>OEIS A402872</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">c6_ext_46_50</a></td></tr>
+            <tr data-family="extremal"><th>ex(48, C6)</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>C6-Free Turan</td><td class="num">Open</td><td class="num"><strong>&ge; 129</strong></td><td class="num">Verified LB</td><td>OEIS A402872</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">c6_ext_46_50</a></td></tr>
+            <tr data-family="extremal"><th>ex(49, C6)</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>C6-Free Turan</td><td class="num">Open</td><td class="num"><strong>&ge; 132</strong></td><td class="num">Verified LB</td><td>OEIS A402872</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">c6_ext_46_50</a></td></tr>
+            <tr data-family="extremal"><th>ex(50, C6)</th><td><span class="rs-dot" style="background:var(--r-ter)"></span>C6-Free Turan</td><td class="num">Open</td><td class="num"><strong>&ge; 134</strong></td><td class="num">Verified LB</td><td>OEIS A402872</td><td><a class="tbl-link" href="https://github.com/MD-Mushfiqur123/dna-deletion-and-turan-bounds" target="_blank" rel="noopener">c6_ext_46_50</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -877,7 +885,7 @@ code.i{background:var(--soft);border-radius:6px;padding:.12em .4em;font-size:.88
         <div class="card rv">
           <span class="n">01</span>
           <h3>Clean-room verifiers</h3>
-          <p>Run <code class="i">python verify.py</code> on the witness files to independently verify zero subsequence collisions, zero 6-cycles, and 100% subset coverage across all 85 verified discoveries.</p>
+          <p>Run <code class="i">python verify.py</code> on the witness files to independently verify zero subsequence collisions, zero 6-cycles, and 100% subset coverage across all 93 verified discoveries.</p>
         </div>
         <div class="card rv" style="--d:.06s">
           <span class="n">02</span>
