@@ -121,3 +121,6 @@
 - **`D_4(10, t=5) = 11`:** Beats Helberg `2` (`5.5x`, `1,048,576` DNA space, `verified=True`, `dna_del_batch4.json`).
 - **Girth >= 5 `ex(n, {C_3, C_4})` (`n=66..70`):** `238, 242, 247, 251, 256` (`verified=True`, `girth5_ext_66_70.json`).
 - **`C_6`-Free Turan `ex(n, C_6)` (`n=56..60`):** `152, 154, 157, 160, 164` (`verified=True`, `c6_ext_56_60.json`).
+- **Minted DOIs for Batch 4 (`14` Witnesses) & Houghten-44:**
+  - Batch 4 (`14` Witnesses): Figshare DOI [`10.6084/m9.figshare.35516677`](https://doi.org/10.6084/m9.figshare.35516677) (`Public`, `CC BY 4.0`).
+  - Houghten-44 (`44` Confirmed Breaks): Figshare DOI [`10.6084/m9.figshare.35516680`](https://doi.org/10.6084/m9.figshare.35516680) (`Public`, `CC BY 4.0`).
