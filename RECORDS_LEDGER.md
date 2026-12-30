@@ -11,7 +11,7 @@
 | Target | Previous Best | New Verified Result | Notes & Witness |
 | :--- | :---: | :---: | :--- |
 | **`A288583(10)`** | Open (`n=10`) | **`76`** (`j = 76..115` SAT) | DOI [`10.6084/m9.figshare.35515087`](https://doi.org/10.6084/m9.figshare.35515087) · 40 SAT witnesses |
-| **`A288583(11)`** | Open (`n=11`) | **`92 <= a(11) <= 96`** | `j=76..91` UNSAT (run `52574241250`) + `j=96..115` SAT (run `52690697975`) |
+| **`A288583(11)`** | Open (`n=11`) | **`92..96` (`j=93` UNSAT)** | `j=76..91,93` UNSAT (runs `52574241250`/`52693999505`) + `j=96..115` SAT (run `52690697975`) |
 
 ### B. La Jolla Covering Designs `C(v, k, t)` — DOI [`10.6084/m9.figshare.35515084`](https://doi.org/10.6084/m9.figshare.35515084)
 | Design | Published Best | New Verified Size | Lower Bound | Witness File |
