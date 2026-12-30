@@ -97,10 +97,10 @@
   - **Modular Strong $B_3$:** `n = 2..5 -> [4, 13, 34, 69]`
   - *(Note: OEIS allows 1 active pending draft per new contributor account, so Modular $B_3$ submissions wait until `A288583` is approved.)*
 
-### D. Showcase Portal (`119` Verified Discoveries / `54` Confirmed Breaks)
-- **Live Portal Repo:** [`github.com/MD-Mushfiqur123/math-records-showcase`](https://github.com/MD-Mushfiqur123/math-records-showcase) (`main`, 1:1 Craftly Research parity, `119` verified discoveries).
+### D. Showcase Portal (`201` Verified Discoveries / `56` Confirmed Breaks)
+- **Live Portal Repo:** [`github.com/MD-Mushfiqur123/math-records-showcase`](https://github.com/MD-Mushfiqur123/math-records-showcase) (`main`, 1:1 Craftly Research parity, `201` verified discoveries).
 
-### E. New Morning Additions (2026-12-30 — `43` New Verified Discoveries)
+### E. New Additions (2026-12-30 / 2026-12-31 — `125` New Verified Discoveries)
 - **`A288583(11) >= 92`:** `j=76..91` proven `UNSAT` via GitHub Actions `weak-sidon-hunt` run `52574241250`.
 - **`D_4(10, t=2) = 880`:** Beats Helberg `9` (`97.78x`, `1,048,576` DNA space, `verified=True`, `dna_del_batch_new.json`).
 - **`D_3(10, t=2) = 137`:** Beats Helberg `8` (`17.12x`, `59,049` ternary space, `verified=True`, `dna_del_batch_new.json`).
@@ -124,3 +124,8 @@
 - **Minted DOIs for Batch 4 (`14` Witnesses) & Houghten-44:**
   - Batch 4 (`14` Witnesses): Figshare DOI [`10.6084/m9.figshare.35516677`](https://doi.org/10.6084/m9.figshare.35516677) (`Public`, `CC BY 4.0`).
   - Houghten-44 (`44` Confirmed Breaks): Figshare DOI [`10.6084/m9.figshare.35516680`](https://doi.org/10.6084/m9.figshare.35516680) (`Public`, `CC BY 4.0`).
+- **200+ Milestone Sprint (2026-12-31 — `+82` Verified Discoveries -> `201` Total):**
+  - **2 New Houghten (2008) Confirmed Breaks (`houghten_remaining_hits.json`):** `D_3(9, 7) = 22` (`+10.0%` vs `20`), `D_3(9, 8) = 19` (`+5.6%` vs `18`).
+  - **10 Deletion Codes (`dna_del_batch5.json`):** `D_2(11,4)=5`, `D_2(12,4)=6`, `D_2(13,4)=7`, `D_2(14,4)=9`, `D_2(15,3)=25`, `D_3(10,4)=11`, `D_3(11,4)=15`, `D_3(11,5)=8`, `D_4(8,4)=9`, `D_4(9,4)=14`.
+  - **40 Girth >= 5 `ex(n, {C_3, C_4})` (`n=71..110`):** `261` through `483` (`girth5_ext_71_80.json`, `girth5_ext_81_95.json`, `girth5_ext_96_110.json`).
+  - **30 `C_6`-Free Turan `ex(n, C_6)` (`n=61..90`):** `167` through `247` (`c6_ext_61_70.json`, `c6_ext_71_90.json`).
