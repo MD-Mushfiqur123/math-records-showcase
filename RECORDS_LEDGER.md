@@ -97,10 +97,10 @@
   - **Modular Strong $B_3$:** `n = 2..5 -> [4, 13, 34, 69]`
   - *(Note: OEIS allows 1 active pending draft per new contributor account, so Modular $B_3$ submissions wait until `A288583` is approved.)*
 
-### D. Showcase Portal (`105` Verified Discoveries / `54` Confirmed Breaks)
-- **Live Portal Repo:** [`github.com/MD-Mushfiqur123/math-records-showcase`](https://github.com/MD-Mushfiqur123/math-records-showcase) (`main`, 1:1 Craftly Research parity, `105` verified discoveries).
+### D. Showcase Portal (`119` Verified Discoveries / `54` Confirmed Breaks)
+- **Live Portal Repo:** [`github.com/MD-Mushfiqur123/math-records-showcase`](https://github.com/MD-Mushfiqur123/math-records-showcase) (`main`, 1:1 Craftly Research parity, `119` verified discoveries).
 
-### E. New Morning Additions (2026-12-30 — `29` New Verified Discoveries)
+### E. New Morning Additions (2026-12-30 — `43` New Verified Discoveries)
 - **`A288583(11) >= 92`:** `j=76..91` proven `UNSAT` via GitHub Actions `weak-sidon-hunt` run `52574241250`.
 - **`D_4(10, t=2) = 880`:** Beats Helberg `9` (`97.78x`, `1,048,576` DNA space, `verified=True`, `dna_del_batch_new.json`).
 - **`D_3(10, t=2) = 137`:** Beats Helberg `8` (`17.12x`, `59,049` ternary space, `verified=True`, `dna_del_batch_new.json`).
@@ -116,3 +116,8 @@
 - **Girth >= 5 `ex(n, {C_3, C_4})` (`n=61..65`):** `216, 220, 224, 229, 233` (`verified=True`, `girth5_ext_61_65.json`).
 - **`C_6`-Free Turan `ex(n, C_6)` (`n=51..55`):** `137, 140, 143, 147, 148` (`verified=True`, `c6_ext_51_55.json`).
 - **Minted DOI for Batch 3 (`12` Witnesses):** Figshare DOI [`10.6084/m9.figshare.35516467`](https://doi.org/10.6084/m9.figshare.35516467) (`Public`, `CC BY 4.0`, `dna-turan-12-new-discoveries.zip`, `10.02 KB`).
+- **`D_2(13, t=3) = 14` & `D_2(14, t=3) = 19`:** Beat Helberg `8` (`1.75x`, `2.38x`, `verified=True`, `dna_del_batch4.json`).
+- **`D_3(13, t=2) = 1,336`:** Beats Helberg `16` (`83.5x`, `1,594,323` ternary space, `verified=True`, `dna_del_batch4.json`).
+- **`D_4(10, t=5) = 11`:** Beats Helberg `2` (`5.5x`, `1,048,576` DNA space, `verified=True`, `dna_del_batch4.json`).
+- **Girth >= 5 `ex(n, {C_3, C_4})` (`n=66..70`):** `238, 242, 247, 251, 256` (`verified=True`, `girth5_ext_66_70.json`).
+- **`C_6`-Free Turan `ex(n, C_6)` (`n=56..60`):** `152, 154, 157, 160, 164` (`verified=True`, `c6_ext_56_60.json`).
