@@ -129,3 +129,4 @@
   - **10 Deletion Codes (`dna_del_batch5.json`):** `D_2(11,4)=5`, `D_2(12,4)=6`, `D_2(13,4)=7`, `D_2(14,4)=9`, `D_2(15,3)=25`, `D_3(10,4)=11`, `D_3(11,4)=15`, `D_3(11,5)=8`, `D_4(8,4)=9`, `D_4(9,4)=14`.
   - **40 Girth >= 5 `ex(n, {C_3, C_4})` (`n=71..110`):** `261` through `483` (`girth5_ext_71_80.json`, `girth5_ext_81_95.json`, `girth5_ext_96_110.json`).
   - **30 `C_6`-Free Turan `ex(n, C_6)` (`n=61..90`):** `167` through `247` (`c6_ext_61_70.json`, `c6_ext_71_90.json`).
+  - **Minted Figshare DOI for all `82` Witnesses:** [`10.6084/m9.figshare.35525302`](https://doi.org/10.6084/m9.figshare.35525302) (`Public`, `CC BY 4.0`, `dna-turan-82-new-discoveries.zip`, `37.99 kB`).
